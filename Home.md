@@ -12,7 +12,6 @@ You can go here to open the project in the EasyEda editor or get the BOM:
 [EasyEda link](https://easyeda.com/Rick100/ir_picaxe)
 
 Schematic:
-
 ![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-Picxae-08M2-version/blob/main/images/schem.png)
 
 Board:
