@@ -9,5 +9,10 @@ This 3d printed project is a remote controlled toy robot that is driven by a sin
 You can go here to open the project in the EasyEda editor or get the BOM:
 [EasyEda link](https://easyeda.com/Rick100/ir_picaxe)
 
+Schematic:
+
+Board:
+
+
 More links coming...
 
