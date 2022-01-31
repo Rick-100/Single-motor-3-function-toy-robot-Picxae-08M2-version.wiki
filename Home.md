@@ -3,6 +3,15 @@
 
 ![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-Picxae-08M2-version/blob/main/images/bots.png)
 
+Youtube video:
+
+https://youtu.be/iZyNret8acI
+
+Thingiverse link:
+
+https://www.thingiverse.com/thing:5224509
+
+
 This 3d printed project is a remote controlled toy robot that is driven by a single motor. It can move forward and steer left or right. The motor is an N20 gear motor. The battery is a 200 mah Eachine drone battery I got from Banggood. The remote control is a universal infrared remote unit set up to transmit 12 bit Sony codes. The ir commands are interpeted by a microcontroller and drive the motor through a L9110s motor driver. When the motor is driven forward it drives the selected wheels. When the motor is driven in reverse, it drives a cam assembly that cause the idler for each wheel to engage or disengage. A switch thats closed or opened by another cam is used to keep track of the position of the cams that engage the wheels. The single switch is the only feedback the mcu gets. The mcu just counts to keep track of which way it's moving. The system depends on being powered up with the cams set in the forward direction. It seems to work pretty well. I'm designing some other similar toys that will use the same system. I'll share them when they are finished.
 
  There are two versions of the mcu board. One uses an Attiny85 and the other uses a Picaxe 08M2. I used to do a lot with the Picaxe and it's a nice fit for this project. It's Basic language is less intimidating than the Arduino C++ language. It also contains built in commands for reading Sony ir codes. I will include links to the EasyEda schematics and boards for both versions. You can order the boards through JCLPCB, PCBWay, or any place you choose. I got 5 of each board from JCLPCB for a under 20 dollars. You just have to watch which shipping method you pick. The only surface mount component on the boards is the L9110s but it's it can be easily hand soldered. The resitors are all 1/8 Watt. The gerber files for having the boards maufactured will be on the Github for either the Picaxe ar Attiny board.You will need to zip them up  to send them to the pcb maufacturer. You can also open the project in EasyEda and get the zip files from there.
@@ -21,5 +30,4 @@ Board:
 ![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-Picxae-08M2-version/blob/main/images/board.png)
 
 
-More links coming...
 
