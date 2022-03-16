@@ -29,5 +29,10 @@ Board:
 
 ![](https://github.com/Rick-100/Single-motor-3-function-toy-robot-Picxae-08M2-version/blob/main/images/board.png)
 
+### Another robot you can drive with this board.
+I've built another robot that has only 2 functions. It can drive forward or spin on it's axis for steering. For controlling this robot use the attiny85_sony_ir_basic_pwm.ino or attiny85_sony_ir_basic_pwm.hex files. It doesn't require the switch.
+
+Here's a video of this version of the robot:
+https://youtu.be/TWOMCni3EWI
 
 
