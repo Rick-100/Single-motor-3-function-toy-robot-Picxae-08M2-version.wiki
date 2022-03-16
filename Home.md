@@ -38,4 +38,6 @@ I've built another robot that has only 2 functions. It can drive forward or spin
 Here's a video of this version of the robot:
 https://youtu.be/TWOMCni3EWI
 
+[Thingiverse link](https://www.thingiverse.com/thing:5319413)
+
 
