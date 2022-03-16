@@ -40,4 +40,6 @@ https://youtu.be/TWOMCni3EWI
 
 [Thingiverse link](https://www.thingiverse.com/thing:5319413)
 
+[PrusaPrinters link](https://www.prusaprinters.org/prints/151241-single-motor-2-function-steerable-ir-controlled-ro)
+
 
